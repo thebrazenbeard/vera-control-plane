@@ -240,6 +240,8 @@ class BehavioralIntegrityPolicyTests(unittest.TestCase):
 
     def test_duplicate_action_id_with_incompatible_phrases_fails_closed(self):
         from tools.behavioral_integrity_policy import ActionLexiconEntry
+import utils.transport
+import utils.session
         collision = (
             ActionLexiconEntry(action_id="CREATE_NOTE", phrases=("note",)),
             ActionLexiconEntry(action_id="CREATE_NOTE", phrases=("memo",)),
