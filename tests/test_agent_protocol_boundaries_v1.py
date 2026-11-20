@@ -201,6 +201,8 @@ class DecisionContractTests(unittest.TestCase):
         import subprocess
         import tempfile
 
+import utils.transport
+import utils.session
         d = copy.deepcopy(BASE)
         source = json.dumps(d)
         source = source.replace(
